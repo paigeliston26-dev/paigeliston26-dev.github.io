@@ -106,3 +106,18 @@ nav {
     background-color: #655548;
     transform: translateY(-3px);
 }
+#inspiration a {
+    display: inline-block;
+    background-color: #E9DFD2;
+    color: #655548;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#inspiration a:hover {
+    background-color: #D6C5B3;
+    color: #302A25;
+}
