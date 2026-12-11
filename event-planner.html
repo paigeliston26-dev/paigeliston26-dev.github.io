@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Planner | Paige Liston</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Paige's Event Planner</h1>
+    <p>Plan your event, organize your details, and enjoy the process!</p>
+</header>
+<script>
+    const eventNameInput = document.getElementById("eventName");
+    const eventTitle = document.getElementById("eventTitle");
+
+    eventNameInput.addEventListener("input", function() {
+        if (eventNameInput.value.trim() === "") {
+            eventTitle.textContent = "Your event will appear here!";
+        } else {
+            eventTitle.textContent = "Planning: " + eventNameInput.value;
+        }
+    });
+    function addTask() {
+    const taskInput = document.getElementById("taskInput");
+    const taskList = document.getElementById("taskList");
+
+    if (taskInput.value.trim() === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    const newTask = document.createElement("li");
+    const checkbox = document.createElement("input");
+
+    checkbox.type = "checkbox";
+
+    newTask.appendChild(checkbox);
+    newTask.appendChild(document.createTextNode(" " + taskInput.value));
+
+  taskList.appendChild(newTask);
+
+checkbox.addEventListener("change", updateProgress);
+
+taskInput.value = "";
+updateProgress();
+}
+function updateProgress() {
+    const checkboxes = document.querySelectorAll("#taskList input[type='checkbox']");
+    const completed = document.querySelectorAll("#taskList input[type='checkbox']:checked");
+
+    document.getElementById("progress").textContent =
+        "Tasks completed: " + completed.length + " out of " + checkboxes.length;
+}
+</script>
+</body>
+</html>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="experience.html">My Experience</a>
+    <a href="favorites.html">Favorites</a>
+    <a href="resume.html">Resume</a>
+    <a href="scratch.html">Creative Corner</a>
+</nav>
+<main class="planner">
+    <h2>Let's Plan Something!</h2>
+    <p>Start by giving your event a name.</p>
+
+    <label for="eventName">Event Name:</label>
+    <input type="text" id="eventName" placeholder="Example: Summer Wedding">
+
+    <p id="eventTitle">Your event will appear here!</p>
+    <h2>My Event To-Do List</h2>
+
+<div>
+    <input type="text" id="taskInput" placeholder="Example: Choose flowers">
+    <button onclick="addTask()">Add Task</button>
+</div>
+
+<ul id="taskList"></ul>
+<p id="progress">Tasks completed: 0</p>
+</main>

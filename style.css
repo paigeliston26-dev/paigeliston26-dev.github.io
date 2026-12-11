@@ -1,0 +1,209 @@
+/* Paige's personal website */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F8F5EF;
+    color: #302A25;
+    font-family: Georgia, serif;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #E9DFD2;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 44px;
+    margin: 0;
+    color: #302A25;
+}
+
+header p {
+    color: #655548;
+    font-style: italic;
+    font-size: 18px;
+}
+
+nav {
+    background-color: #FFFDF9;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #655548;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 18px;
+}
+
+nav a:hover {
+    color: #B7A38E;
+}
+
+.intro {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #FFFDF9;
+}
+
+.intro h2 {
+    color: #806B59;
+    font-size: 34px;
+}
+
+.profile-photo {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 25px auto;
+}
+
+#about, #experience, #favorites {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #FFFDF9;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #806B59;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #806B59;
+}
+
+footer {
+    text-align: center;
+    background-color: #E9DFD2;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+    #about, #experience, #favorites {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
+.profile-photo {
+    width: 300px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: 30px auto;
+}
+
+.about-page {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 45px;
+    background-color: #FFFDF9;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.about-page h2 {
+    color: #81766D;
+    font-size: 28px;
+    margin-top: 35px;
+}
+
+.about-page p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.about-page a {
+    color: #655548;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Resume page layout */
+body:has(.resume-page) {
+    background-color: #F8F5EF;
+}
+
+.resume-page {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #FFFDF9;
+    border-radius: 15px;
+}
+
+.resume-page h2 {
+    border-bottom: 1px solid #E9DFD2;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+.resume-page li {
+    margin-bottom: 8px;
+}
+.planner {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #FFFDF9;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.planner input[type="text"] {
+    padding: 12px;
+    border: 1px solid #C8B8A8;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin: 10px;
+}
+
+.planner button {
+    background-color: #806B59;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.planner button:hover {
+    background-color: #655548;
+}
+
+.planner li {
+    text-align: left;
+    margin: 12px;
+}
+
+.planner #progress {
+    color: #806B59;
+    font-weight: bold;
+}
